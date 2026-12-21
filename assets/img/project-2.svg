@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" fill="#212529"/>
+  <rect x="112" y="54" width="230" height="145" rx="14" fill="#dc3545"/>
+  <rect x="136" y="84" width="44" height="30" rx="6" fill="#ffd166"/>
+  <rect x="136" y="138" width="150" height="10" rx="5" fill="rgba(255,255,255,0.85)"/>
+  <rect x="136" y="160" width="90" height="8" rx="4" fill="rgba(255,255,255,0.55)"/>
+  <rect x="298" y="142" width="230" height="164" rx="14" fill="#ffffff"/>
+  <circle cx="413" cy="198" r="28" fill="#198754"/>
+  <path d="M399 198 l10 10 l19 -20" stroke="#ffffff" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="413" y="250" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700" fill="#212529">100% Success</text>
+  <text x="413" y="276" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" fill="#6c757d">13 Live Production Txns</text>
+  <text x="112" y="258" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700" fill="#ffffff">iPay88 Gateway</text>
+  <text x="112" y="280" font-family="Segoe UI, sans-serif" font-size="13" fill="rgba(255,255,255,0.65)">End-to-End Reconciliation</text>
+</svg>

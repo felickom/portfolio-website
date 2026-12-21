@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" fill="#1e2329"/>
+  <rect x="44" y="42" width="552" height="276" rx="10" fill="#2b3138"/>
+  <rect x="44" y="42" width="552" height="40" rx="10" fill="#161a1e"/>
+  <text x="68" y="67" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#ffffff">Permintaan Jasa · Order to Realization</text>
+  <text x="572" y="67" text-anchor="end" font-family="Segoe UI, sans-serif" font-size="12" fill="rgba(255,255,255,0.6)">JWT · BCrypt · RBAC</text>
+
+  <!-- Step 1: PJ -->
+  <rect x="74" y="114" width="144" height="162" rx="10" fill="#ffffff"/>
+  <rect x="74" y="114" width="144" height="36" rx="10" fill="#dc3545"/>
+  <text x="146" y="138" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#ffffff">1. PJ</text>
+  <text x="146" y="176" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#212529">Permintaan Jasa</text>
+  <rect x="96" y="196" width="100" height="8" rx="4" fill="#dee2e6"/>
+  <rect x="96" y="214" width="84" height="8" rx="4" fill="#dee2e6"/>
+  <rect x="96" y="232" width="92" height="8" rx="4" fill="#adb5bd"/>
+  <text x="146" y="260" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" fill="#6c757d">PLU · Lokasi · Qty</text>
+
+  <!-- Arrow 1 -->
+  <path d="M226 195 h16" stroke="#dc3545" stroke-width="4" stroke-linecap="round"/>
+  <path d="M236 187 l8 8 l-8 8" stroke="#dc3545" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 2: SPK -->
+  <rect x="248" y="114" width="144" height="162" rx="10" fill="#ffffff"/>
+  <rect x="248" y="114" width="144" height="36" rx="10" fill="#212529"/>
+  <text x="320" y="138" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#ffffff">2. SPK</text>
+  <text x="320" y="176" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#212529">Perintah Kerja</text>
+  <rect x="270" y="196" width="100" height="8" rx="4" fill="#dee2e6"/>
+  <rect x="270" y="214" width="88" height="8" rx="4" fill="#dee2e6"/>
+  <rect x="270" y="232" width="76" height="8" rx="4" fill="#adb5bd"/>
+  <text x="320" y="260" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" fill="#6c757d">Supplier · Termin</text>
+
+  <!-- Arrow 2 -->
+  <path d="M400 195 h16" stroke="#198754" stroke-width="4" stroke-linecap="round"/>
+  <path d="M410 187 l8 8 l-8 8" stroke="#198754" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 3: BA -->
+  <rect x="422" y="114" width="144" height="162" rx="10" fill="#ffffff"/>
+  <rect x="422" y="114" width="144" height="36" rx="10" fill="#198754"/>
+  <text x="494" y="138" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#ffffff">3. BA</text>
+  <text x="494" y="176" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="13" font-weight="700" fill="#212529">Berita Acara</text>
+  <rect x="444" y="196" width="100" height="8" rx="4" fill="#dee2e6"/>
+  <rect x="444" y="214" width="90" height="8" rx="4" fill="#dee2e6"/>
+  <rect x="444" y="232" width="82" height="8" rx="4" fill="#adb5bd"/>
+  <text x="494" y="260" text-anchor="middle" font-family="Segoe UI, sans-serif" font-size="11" fill="#6c757d">PPN · PPh · Realisasi</text>
+</svg>
